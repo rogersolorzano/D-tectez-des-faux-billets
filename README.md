@@ -1,2 +1,2 @@
-# D-tectez-des-faux-billets
+# Detectez-des-faux-billets
 Détectez des faux billets
